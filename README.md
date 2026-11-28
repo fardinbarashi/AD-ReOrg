@@ -89,15 +89,13 @@ cd C:\Tools\AD-ReOrg
 powershell.exe -STA -ExecutionPolicy Bypass -File .\AD-ReOrg.ps1
 ```
 
-The files are unblocked automatically at start.
-
 **3. Connect**
 
 Check **Root** in the top bar and click **Connect & load AD**.
 
 **4. Pick a tool**
 
-Choose a tool in the sidebar. The **(i)** button next to the tool name explains how it works. **Browse...** opens a searchable tree of the domain.
+Choose a tool in the sidebar. The **(i)** button next to the tool name explains how it works.
 
 ---
 
